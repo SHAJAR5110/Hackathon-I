@@ -1,0 +1,23 @@
+[project]
+name = "todoapp"
+version = "0.1.0"
+description = "In-memory command-line todo application built with Python 3.13+ and test-first development"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    {name = "Claude Code", email = "noreply@anthropic.com"}
+]
+license = {text = "MIT"}
+
+[project.scripts]
+todoapp = "todoapp.cli.main:main"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
