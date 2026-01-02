@@ -65,10 +65,10 @@
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T013 [P] [US1] Unit test for Task model creation in tests/unit/test_task_model.py (test __init__, validate required fields, immutable created_at)
-- [ ] T014 [P] [US1] Unit test for TaskStore.add() method in tests/unit/test_task_store.py (test add with full fields, add with title only, unique ID assignment, return new task)
-- [ ] T015 [P] [US1] Unit test for validation helpers in tests/unit/test_helpers.py (test validate_title with valid/invalid inputs, test validate_description)
-- [ ] T016 [US1] Integration test for 'add' CLI command in tests/integration/test_cli_flow.py (test: uv run todoapp add "title", uv run todoapp add "title" --description "desc")
+- [x] T013 [P] [US1] Unit test for Task model creation in tests/unit/test_task_model.py (test __init__, validate required fields, immutable created_at) ✅ COMPLETE
+- [x] T014 [P] [US1] Unit test for TaskStore.add() method in tests/unit/test_task_store.py (test add with full fields, add with title only, unique ID assignment, return new task) ✅ COMPLETE
+- [x] T015 [P] [US1] Unit test for validation helpers in tests/unit/test_helpers.py (test validate_title with valid/invalid inputs, test validate_description) ✅ COMPLETE
+- [x] T016 [US1] Integration test for 'add' CLI command in tests/integration/test_cli_flow.py (test: uv run todoapp add "title", uv run todoapp add "title" --description "desc") ✅ COMPLETE
 
 ### Implementation for User Story 1
 
