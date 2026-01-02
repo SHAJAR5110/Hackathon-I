@@ -1,8 +1,85 @@
 # TodoApp - Phase I: In-Memory Python Console Application
 
-A command-line todo application built with Python 3.13+, UV package manager, and Spec-Driven Development (SDD) methodology.
+A simple, interactive command-line todo application built with Python 3.13+, UV package manager, and Spec-Driven Development (SDD) methodology.
 
 **GitHub Repository**: [SHAJAR5110/Hackathon-I](https://github.com/SHAJAR5110/Hackathon-I)
+
+---
+
+## ⚡ QUICK START - Run in 2 Steps!
+
+### Step 1: Setup (First Time Only)
+```bash
+git clone https://github.com/SHAJAR5110/Hackathon-I.git
+cd Hackathon-I
+uv sync
+```
+
+### Step 2: Run the App
+```bash
+uv run python run_app.py
+```
+
+**That's it!** The app will open with an interactive menu.
+
+---
+
+## 📋 Interactive Menu
+
+Once you run the app, you'll see this menu:
+
+```
+==================================================
+        TODO APP - MAIN MENU
+==================================================
+1. Add Task
+2. View All Tasks
+3. Mark Task Complete/Incomplete
+4. Update Task
+5. Delete Task
+6. Exit
+==================================================
+Enter your choice (1-6):
+```
+
+Just **enter 1-6** and follow the prompts!
+
+---
+
+## 📝 Example Usage
+
+```
+Enter your choice (1-6): 1
+--- ADD TASK ---
+Enter task title: Buy groceries
+Enter task description (optional, press Enter to skip): milk, eggs, bread
+
+[SUCCESS] Task #1 created: Buy groceries
+
+Press Enter to continue...
+
+Enter your choice (1-6): 2
+--- VIEW ALL TASKS ---
+
+ID   Status   Title                    Description
+1    [ ]      Buy groceries            milk, eggs, bread
+
+Press Enter to continue...
+
+Enter your choice (1-6): 3
+--- MARK TASK COMPLETE/INCOMPLETE ---
+Enter task ID: 1
+
+[SUCCESS] Task #1 marked as COMPLETED
+
+Press Enter to continue...
+
+Enter your choice (1-6): 6
+
+[INFO] Goodbye! Exiting...
+```
+
+---
 
 ## Objective
 
